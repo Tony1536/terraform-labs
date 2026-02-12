@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars
+
+# Crash logs
+crash.log
+
+# Editor
+.vscode/
+.idea/
+# Archivos que no deben subirse
+datos.py
+de
+tipos
